@@ -126,7 +126,7 @@ export const AboutModal: React.FC<AboutModalProps> = ({ onClose }) => {
 
           {/* Game Description */}
           <p className="font-medium px-1">
-            <strong className="font-cartoon text-amber-900 font-black">SpongeBob: Jellyfish Catcher</strong> is an authentic 2000s cartoon arcade tribute set in Bikini Bottom’s Jellyfish Fields, crafted with hand-painted nautical colors, expressive character animation, and nostalgic sounds.
+            <strong className="font-cartoon text-amber-900 font-black">Iran-Bob Tafa-fish Catcher</strong> is an authentic 2000s cartoon arcade tribute set in Bikini Bottom’s Jellyfish Fields, crafted with hand-painted nautical colors, expressive character animation, and nostalgic sounds.
           </p>
 
           {/* Fan Tribute Disclaimer */}

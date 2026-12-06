@@ -62,11 +62,11 @@ export const MainMenu: React.FC<MainMenuProps> = ({
           <div className="inline-block px-3.5 py-1 rounded-full bg-yellow-300 border-2 border-amber-800 text-amber-950 text-[11px] sm:text-xs font-black uppercase tracking-widest mb-1.5 shadow-[0_2px_0_#78350f]">
             Classic Cartoon Arcade
           </div>
-          <h1 className="font-cartoon text-4xl sm:text-5xl md:text-6xl font-black tracking-normal text-amber-300 drop-shadow-[0_4px_0_#78350f] stroke-text leading-tight">
-            SPONGEBOB
+          <h1 className="font-cartoon text-4xl sm:text-5xl md:text-6xl font-black tracking-normal text-amber-300 drop-shadow-[0_4px_0_#78350f] stroke-text leading-tight px-2">
+            IRAN-BOB
           </h1>
-          <h2 className="font-cartoon text-2xl sm:text-3xl md:text-4xl font-black tracking-normal text-sky-200 drop-shadow-[0_3px_0_#075985] -mt-1">
-            JELLYFISH CATCHER
+          <h2 className="font-cartoon text-[1.4rem] sm:text-3xl md:text-4xl font-black tracking-normal text-sky-200 drop-shadow-[0_3px_0_#075985] -mt-0.5 leading-tight px-2">
+            TAFA-FISH CATCHER
           </h2>
           <p className="text-xs sm:text-sm text-sky-100/95 font-medium mt-1.5 max-w-xs sm:max-w-sm mx-auto drop-shadow leading-relaxed">
             Run, swim, and catch jellyfish in Jellyfish Fields! Avoid electric shocks and scoop up bonus power-ups!

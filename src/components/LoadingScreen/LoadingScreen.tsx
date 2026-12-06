@@ -64,11 +64,11 @@ export const LoadingScreen: React.FC<LoadingScreenProps> = ({ onLoaded }) => {
       </div>
 
       {/* Title */}
-      <h1 className="font-cartoon text-3xl sm:text-4xl font-extrabold text-amber-300 drop-shadow-md mb-2">
-        SPONGEBOB
+      <h1 className="font-cartoon text-3xl sm:text-4xl font-extrabold text-amber-300 drop-shadow-md mb-1 leading-tight px-2">
+        IRAN-BOB
       </h1>
-      <h2 className="font-cartoon text-lg sm:text-xl font-bold text-sky-200 mb-6">
-        JELLYFISH CATCHER
+      <h2 className="font-cartoon text-base sm:text-xl font-bold text-sky-200 mb-6 leading-tight px-2">
+        TAFA-FISH CATCHER
       </h2>
 
       {/* Progress Bar */}

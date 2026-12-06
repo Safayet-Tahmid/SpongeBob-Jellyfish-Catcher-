@@ -69,8 +69,9 @@ export default function App() {
   // Device touch detection
   const [isTouchDevice, setIsTouchDevice] = useState(false);
 
-  // Initialize storage
+  // Initialize storage & document title
   useEffect(() => {
+    document.title = 'Iran-Bob Tafa-fish Catcher';
     const loadedS = loadSettings();
     const loadedSt = loadStats();
     setSettings(loadedS);

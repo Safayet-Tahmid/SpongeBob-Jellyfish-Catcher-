@@ -192,6 +192,16 @@ export const MainMenu: React.FC<MainMenuProps> = ({
             </button>
           </div>
         </div>
+
+        {/* Centered Developer Credit */}
+        <div className="mt-4 sm:mt-5 flex flex-col items-center text-center select-none">
+          <span className="text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.22em] text-amber-100/90 drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)]">
+            DEVELOPED BY
+          </span>
+          <span className="font-cartoon text-lg sm:text-xl md:text-2xl font-black tracking-wide text-amber-300 drop-shadow-[0_2px_0_#78350f] leading-tight mt-0.5">
+            SAFAYET TAHMID
+          </span>
+        </div>
       </div>
 
       {/* Bottom Footer Stats Strip (Protected from home indicator & bottom bezel) */}
